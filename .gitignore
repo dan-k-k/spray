@@ -1,0 +1,42 @@
+# .gitignore
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# C++ & CMake Build Artifacts
+build/
+CMakeCache.txt
+CMakeFiles/
+*.o
+*.obj
+*.dylib
+*.so
+*.a
+*.exe
+*.app/
+*.vst3/
+*.component/
+
+# Python Environments & Cache
+prototypes/python/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+
+# Audio Files (Crucial: Keep the repo lightweight)
+audio/outputs/*.wav
+audio/outputs/*.aif
+audio/outputs/*.mp3
+# Note: You might want to keep *small* reference files in audio/inputs, 
+# so you could explicitly un-ignore them or just ignore the outputs.
+
+# IDEs
+.vscode/
+.idea/
+*.xcodeproj/
+
